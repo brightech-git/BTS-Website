@@ -1,0 +1,180 @@
+.toolbar-area {
+  background-color: #000000;
+  padding: 10px 0;
+  border-bottom: 1px solid grey;
+  color: white;
+}
+
+.inner-tools-area {
+  width: 90%;
+  margin: auto;
+}
+
+.toolsbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.toolsbar > ul > li {
+  padding: 10px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 300;
+  font-size: 14px;
+}
+
+.toolsbar > ul > li > a {
+  color: white;
+  text-decoration: none;
+}
+
+.social-links {
+  display: flex;
+  justify-content: space-around;
+}
+
+.toolbar-center ul {
+  display: flex;
+  justify-content: center;
+}
+
+/* Navbar Styles */
+.Navbar {
+  width: 100%;
+  background-color: rgb(2, 47, 88);
+  position: relative;
+  transform: translateY(-100%);
+  opacity: 0;
+  transition: transform 0.5s ease-out, opacity 0.5s ease-out;
+  z-index: 1000;
+
+  /* Adjust height */
+  height: 60px;  /* You can change this value to whatever you prefer */
+}
+
+
+.Navbar.slide-down {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.Navbar.scrolled {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.navbar-container {
+  width: 90%;
+  margin: auto;
+  padding: 5px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-logo {
+  width: 50px;
+  height: auto;
+  padding-bottom: 30px;
+}
+
+.company-name {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: white;
+  padding-bottom: 30px;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  padding-bottom: 30px;
+}
+
+.burger-menu {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 10px;
+  font-size: 20px;
+  
+}
+
+.burger-menu:hover {
+  color: #b2b0c4;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #858585;
+}
+
+/* Mobile Styles */
+@media screen and (max-width: 1200px) {
+  .toolbar-area {
+      display: none;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .burger-menu {
+      display: block;
+  }
+
+  .navbar-links {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background-color: #000000;
+      flex-direction: column;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .navbar-links.active {
+      display: flex;
+  }
+
+  .navbar-links a {
+      padding: 10px 0;
+  }
+
+  .company-name {
+      font-size: 1.1rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .navbar-logo {
+      width: 40px;
+  }
+
+  .company-name {
+      font-size: 1rem;
+  }
+}
